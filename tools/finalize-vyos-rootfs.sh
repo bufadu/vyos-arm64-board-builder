@@ -170,6 +170,15 @@ if grep -qx 'STABLE_MAC=yes' "$PROFILE_DIR/board-network.env" 2>/dev/null; then
     install -m 0644 "$PAYLOAD/64-vyos-arm64-stable-mac.link" "$ROOTFS/etc/systemd/network/64-vyos-arm64-stable-mac.link"
 fi
 
+# Opt-in board LEDs for NIC link/traffic, for RJ45 jacks without LEDs (NET_LEDS=).
+rm -f "$SBIN_DIR/vyos-arm64-net-leds.sh" \
+    "$ROOTFS/etc/udev/rules.d/99-vyos-arm64-net-leds.rules"
+if grep -q '^NET_LEDS=..' "$PROFILE_DIR/board-network.env" 2>/dev/null; then
+    install -m 0755 "$PAYLOAD/vyos-arm64-net-leds.sh" "$SBIN_DIR/vyos-arm64-net-leds.sh"
+    install -d -m 0755 "$ROOTFS/etc/udev/rules.d"
+    install -m 0644 "$PAYLOAD/99-vyos-arm64-net-leds.rules" "$ROOTFS/etc/udev/rules.d/99-vyos-arm64-net-leds.rules"
+fi
+
 for script in \
     ap-dhcp-wan-setup.sh \
     dhcp-wan-ssh-setup.sh \

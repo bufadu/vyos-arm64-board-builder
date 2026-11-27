@@ -1,0 +1,5 @@
+# Board LEDs that show NIC link and traffic (NET_LEDS in the board network
+# profile). RUN executes after 65-vyos-net.rules has named the interface;
+# renames re-bind, and so does a LED driver that loads after the NICs.
+ACTION=="add|move", SUBSYSTEM=="net", DRIVERS=="?*", RUN+="/usr/local/sbin/vyos-arm64-net-leds.sh"
+ACTION=="add", SUBSYSTEM=="leds", RUN+="/usr/local/sbin/vyos-arm64-net-leds.sh"

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "model": "nanopi-r28s",
+  "name": "NanoPi R28S",
+  "armbian_board": "nanopi-zero2",
+  "architecture": "arm64",
+  "soc": "rk3528",
+  "device_tree": {
+    "boot_fdt_file": "rockchip/rk3528-nanopi-r28s.dtb"
+  },
+  "boot": {
+    "provider": "armbian-uboot",
+    "handoff": "uboot-extlinux",
+    "uboot": true
+  },
+  "requirements": {
+    "hardware_config": "tests/fixtures/nanopi-r28s/expected-hardware.config"
+  }
+}

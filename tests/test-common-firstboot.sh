@@ -61,6 +61,8 @@ test ! -e "$ROOTFS/usr/share/vyos-arm64-board-builder/board-network.env"
 test ! -e "$ROOTFS/usr/local/sbin/vyos-arm64-stable-mac.sh"
 test ! -e "$ROOTFS/etc/udev/rules.d/64-vyos-arm64-stable-mac.rules"
 test ! -e "$ROOTFS/etc/systemd/network/64-vyos-arm64-stable-mac.link"
+test ! -e "$ROOTFS/usr/local/sbin/vyos-arm64-net-leds.sh"
+test ! -e "$ROOTFS/etc/udev/rules.d/99-vyos-arm64-net-leds.rules"
 test ! -e "$ROOTFS/usr/local/sbin/vyos-arm64-tailscale-readiness"
 test ! -e "$ROOTFS/usr/local/sbin/tailscale"
 test ! -e "$ROOTFS/usr/local/sbin/vyos-arm64-kvm-readiness"
@@ -282,4 +284,55 @@ test -x "$R3S_ROOTFS/usr/local/sbin/vyos-arm64-stable-mac.sh"
 grep -Fq 'ENV{VYOS_ARM64_STABLE_MAC}="1"' "$R3S_ROOTFS/etc/udev/rules.d/64-vyos-arm64-stable-mac.rules"
 grep -Fxq 'Property=VYOS_ARM64_STABLE_MAC=1' "$R3S_ROOTFS/etc/systemd/network/64-vyos-arm64-stable-mac.link"
 grep -Fxq 'MACAddressPolicy=none' "$R3S_ROOTFS/etc/systemd/network/64-vyos-arm64-stable-mac.link"
+# The R3S LTS jacks have their own LEDs: no board network LEDs there.
+test ! -e "$R3S_ROOTFS/usr/local/sbin/vyos-arm64-net-leds.sh"
+test ! -e "$R3S_ROOTFS/etc/udev/rules.d/99-vyos-arm64-net-leds.rules"
 echo 'PASS: opt-in stable MAC finalization'
+
+# Boards whose RJ45 jacks have no LEDs drive board LEDs from NIC link/traffic.
+R28S_ROOTFS="$WORK/rootfs-r28s"
+mkdir -p "$R28S_ROOTFS"
+seed_timezone "$R28S_ROOTFS"
+bash "$ROOT/tools/finalize-vyos-rootfs.sh" nanopi-r28s "$R28S_ROOTFS" no no base
+R28S_ENV="$R28S_ROOTFS/usr/share/vyos-arm64-board-builder/board-network.env"
+grep -qx 'STABLE_MAC=yes' "$R28S_ENV"
+grep -qx 'NET_LEDS="green:wan=ffbe0000.ethernet green:lan=0000:01:00.0"' "$R28S_ENV"
+test -x "$R28S_ROOTFS/usr/local/sbin/vyos-arm64-net-leds.sh"
+grep -Fq 'RUN+="/usr/local/sbin/vyos-arm64-net-leds.sh"' "$R28S_ROOTFS/etc/udev/rules.d/99-vyos-arm64-net-leds.rules"
+echo 'PASS: opt-in board network LED finalization'
+
+# Fake sysfs: GMAC renamed eth1 by VyOS, RTL8111H eth0, LAN LED not probed yet.
+LED_SYS="$WORK/net-leds-sys"
+mkdir -p "$LED_SYS/devices/platform/ffbe0000.ethernet" \
+    "$LED_SYS/devices/pci0000:00/0000:00:00.0/0000:01:00.0" \
+    "$LED_SYS/class/net/eth0" "$LED_SYS/class/net/eth1" "$LED_SYS/class/net/wg0" \
+    "$LED_SYS/class/leds/green:wan"
+ln -s "$LED_SYS/devices/pci0000:00/0000:00:00.0/0000:01:00.0" "$LED_SYS/class/net/eth0/device"
+ln -s "$LED_SYS/devices/platform/ffbe0000.ethernet" "$LED_SYS/class/net/eth1/device"
+printf '[none] netdev heartbeat\n' > "$LED_SYS/class/leds/green:wan/trigger"
+for attr in device_name link rx tx; do : > "$LED_SYS/class/leds/green:wan/$attr"; done
+printf 'root=/dev/mmcblk1p3\n' > "$WORK/net-leds-cmdline"
+run_net_leds() {
+    VYOS_ARM64_BOARD_NETWORK="$R28S_ENV" VYOS_ARM64_SYSFS="$LED_SYS" \
+        VYOS_ARM64_CMDLINE="$WORK/net-leds-cmdline" \
+        sh "$ROOT/tools/common-firstboot/vyos-arm64-net-leds.sh"
+}
+run_net_leds
+grep -qx 'netdev' "$LED_SYS/class/leds/green:wan/trigger"
+grep -qx 'eth1' "$LED_SYS/class/leds/green:wan/device_name"
+for attr in link rx tx; do grep -qx 1 "$LED_SYS/class/leds/green:wan/$attr"; done
+test ! -e "$LED_SYS/class/leds/green:lan"
+# The LAN LED appears later and the GMAC is renamed: both follow.
+mkdir -p "$LED_SYS/class/leds/green:lan"
+printf '[none] netdev\n' > "$LED_SYS/class/leds/green:lan/trigger"
+for attr in device_name link rx tx; do : > "$LED_SYS/class/leds/green:lan/$attr"; done
+mv "$LED_SYS/class/net/eth1" "$LED_SYS/class/net/eth2"
+run_net_leds
+grep -qx 'eth2' "$LED_SYS/class/leds/green:wan/device_name"
+grep -qx 'eth0' "$LED_SYS/class/leds/green:lan/device_name"
+# vyos_arm64.net_leds=0 leaves the LEDs untouched.
+printf 'none\n' > "$LED_SYS/class/leds/green:lan/trigger"
+printf 'root=/dev/mmcblk1p3 vyos_arm64.net_leds=0\n' > "$WORK/net-leds-cmdline"
+run_net_leds
+grep -qx 'none' "$LED_SYS/class/leds/green:lan/trigger"
+echo 'PASS: board network LEDs follow their NIC device across renames'

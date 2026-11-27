@@ -25,4 +25,8 @@ board_hardware_select() {
     if [[ "$board" == nanopi-r3s-lts ]]; then
         BOARD_PERIPHERAL_PATCHES="profiles/base-hardware/kernel-patches/nanopi-r3s-lts"
     fi
+    if [[ "$board" == nanopi-r28s ]]; then
+        BOARD_BASE_CONFIG="profiles/base-hardware/nanopi-r28s.config"
+        BOARD_PERIPHERAL_PATCHES="profiles/base-hardware/kernel-patches/nanopi-r28s"
+    fi
 }
