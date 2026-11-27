@@ -7,6 +7,10 @@ BOARD="${1:?Usage: $0 <board> [requested-boot-branch] [hardware-branch]}"
 REQUESTED="${2:-auto}"
 HW_BRANCH="${3:-current}"
 EFFECTIVE_BOARD="${ARMBIAN_BOARD:-$BOARD}"
+# The evaluated Armbian config redefines BOARD (and BRANCH) with the Armbian
+# board name. Keep the requested model for the board boot policy lookup.
+POLICY_BOARD="$BOARD"
+POLICY_HW_BRANCH="$HW_BRANCH"
 
 OUT="$ROOT/work/build/$BOARD/armbian-branch-selection"
 ENVFILE="$OUT/config.env"
@@ -67,11 +71,11 @@ fi
 # kernel. Explicit developer overrides above remain authoritative.
 PROFILE="$ROOT/profiles/boot-branches.conf"
 if [[ -f "$PROFILE" ]]; then
-    PREFERRED="$(awk -F'|' -v board="$BOARD" -v hw="$HW_BRANCH" \
+    PREFERRED="$(awk -F'|' -v board="$POLICY_BOARD" -v hw="$POLICY_HW_BRANCH" \
         '$1 == board && $2 == hw { print $3; exit }' "$PROFILE")"
     if [[ -n "$PREFERRED" ]]; then
         has_target "$PREFERRED" || {
-            echo "ERROR: configured boot branch '$PREFERRED' is not supported by $BOARD" >&2
+            echo "ERROR: configured boot branch '$PREFERRED' is not supported by $POLICY_BOARD" >&2
             exit 1
         }
         printf '%s\n' "$PREFERRED"
