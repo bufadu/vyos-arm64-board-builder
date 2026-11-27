@@ -658,8 +658,8 @@
           "dispatched": true,
           "run_id": 40408899225,
           "status": "completed",
-          "conclusion": "failure",
-          "run_attempt": 2,
+          "conclusion": "success",
+          "run_attempt": 3,
           "retry_requested_for_attempt": 2
         },
         "raspberry-pi-5": {
@@ -718,6 +718,998 @@
         }
       ],
       "kernel_refresh_at": "2026-10-26T21:59:22.862641+00:00"
+    },
+    "2026.10.27-0026-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 40511800647,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 40511807253,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 40511814415,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 40511821349,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2
+        }
+      },
+      "vyos_commit": "9ea90bfdbf70f3f07b5bd0ff04784821d36c199c",
+      "kernel_version": "6.18.59"
+    },
+    "2026.10.28-0020-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 40621017915,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 40621021912,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 40621026077,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 40621029949,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "f0cbe66794e2d3c398bb251809343b12e1981da7",
+      "kernel_version": "6.18.59"
+    },
+    "2026.10.29-0020-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 40834494456,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 40834498941,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 40834503013,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 40834507105,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        }
+      },
+      "vyos_commit": "f0cbe66794e2d3c398bb251809343b12e1981da7",
+      "kernel_version": "6.18.59"
+    },
+    "2026.10.30-0020-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 41109056863,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 41109063318,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 41109069805,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 41109077270,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        }
+      },
+      "vyos_commit": "4a0045b21845c4f5e1266ecfdc6d29588764787c",
+      "kernel_version": "6.18.60",
+      "history": [
+        {
+          "boards": {
+            "radxa-e52c": {
+              "dispatched": true,
+              "run_id": 41012086057,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 1
+            },
+            "rock-5b": {
+              "dispatched": true,
+              "run_id": 41012089916,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 1
+            },
+            "raspberry-pi-5": {
+              "dispatched": true,
+              "run_id": 41012093788,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 1
+            },
+            "orangepi5-plus": {
+              "dispatched": true,
+              "run_id": 41012097871,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 1
+            }
+          },
+          "vyos_commit": "446cae3250c8aa3a4de523fe8a33af23a98e3877",
+          "kernel_version": "6.18.59"
+        }
+      ],
+      "kernel_refresh_at": "2026-10-30T18:41:31.431445+00:00"
+    },
+    "2026.10.31-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 41185232215,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 41185234965,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 41185237657,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 41185240812,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "4a0045b21845c4f5e1266ecfdc6d29588764787c",
+      "kernel_version": "6.18.60"
+    },
+    "2026.11.01-1319-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 41343793090,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 41343796365,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 41343799200,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 41343801984,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        }
+      },
+      "vyos_commit": "cb786c5a46429dac75342b821a9219727783ac45",
+      "kernel_version": "6.18.60"
+    },
+    "2026.11.02-0018-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 41378769396,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 41378772141,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 41378775180,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 41378778078,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "cb786c5a46429dac75342b821a9219727783ac45",
+      "kernel_version": "6.18.60"
+    },
+    "2026.11.03-1127-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 41689031939,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 41689039177,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 41689046084,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 41689053979,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        }
+      },
+      "vyos_commit": "1e54719c0e155ca217f8b7a28adee00d113d5080",
+      "kernel_version": "6.18.60"
+    },
+    "2026.11.04-0017-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 41768110358,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 41768114151,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 41768117937,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 41768121593,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "19e1edcbb8622b7722628be8ef11dc87e7e9a4fd",
+      "kernel_version": "6.18.60"
+    },
+    "2026.11.05-0017-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 41987548096,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 41987553217,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 41987557964,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 41987562827,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "19e1edcbb8622b7722628be8ef11dc87e7e9a4fd",
+      "kernel_version": "6.18.60"
+    },
+    "2026.11.07-0015-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 42357722035,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 42357724646,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 42357727120,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 42357729744,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "d167fb685d62f29c8c9a5596c8d8689238f10a1b",
+      "kernel_version": "6.18.60"
+    },
+    "2026.11.08-0018-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 42667333419,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 42667341584,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 42667349723,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 42667356651,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        }
+      },
+      "vyos_commit": "67f05fefc9085c39d9b0de5c2de1a0759aaf24c2",
+      "kernel_version": "6.18.62",
+      "history": [
+        {
+          "boards": {
+            "radxa-e52c": {
+              "dispatched": true,
+              "run_id": 42468073788,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 1
+            },
+            "rock-5b": {
+              "dispatched": true,
+              "run_id": 42468076478,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 1
+            },
+            "raspberry-pi-5": {
+              "dispatched": true,
+              "run_id": 42468080178,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 2,
+              "retry_requested_for_attempt": 1
+            },
+            "orangepi5-plus": {
+              "dispatched": true,
+              "run_id": 42468082899,
+              "status": "completed",
+              "conclusion": "success",
+              "run_attempt": 1
+            }
+          },
+          "vyos_commit": "d167fb685d62f29c8c9a5596c8d8689238f10a1b",
+          "kernel_version": "6.18.60"
+        }
+      ],
+      "kernel_refresh_at": "2026-11-09T17:43:03.759985+00:00"
+    },
+    "2026.11.10-0015-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 42783399259,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 42783405115,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 42783409682,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 42783414752,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "67f05fefc9085c39d9b0de5c2de1a0759aaf24c2",
+      "kernel_version": "6.18.62"
+    },
+    "2026.11.12-0017-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 43155894775,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 43155899294,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 43155903521,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 43155907891,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "2265847708078f1dc632a7eae8988e71ac5d6f91",
+      "kernel_version": "6.18.62",
+      "kernel_release": "6.18.62-1-vyos"
+    },
+    "2026.11.13-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 43404235648,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 43404240299,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 43404244900,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 43404249845,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "4ca0f2129318864f6d3fa835a4a0c8ff9f6f9855",
+      "kernel_version": "6.18.62",
+      "kernel_release": "6.18.62-1-vyos"
+    },
+    "2026.11.14-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 43551555910,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 43551558983,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 43551562574,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 43551565735,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "4ca0f2129318864f6d3fa835a4a0c8ff9f6f9855",
+      "kernel_version": "6.18.62",
+      "kernel_release": "6.18.62-1-vyos"
+    },
+    "2026.11.15-0018-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 43694993460,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 43694996371,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 43694999799,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 43695003640,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "df1c91d8b8855ed644e8cc7dc71158c885ef4a35",
+      "kernel_version": "6.18.62",
+      "kernel_release": "6.18.62-1-vyos"
+    },
+    "2026.11.16-0022-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 43828756583,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 43828761924,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 43828767687,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 43828773355,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "df1c91d8b8855ed644e8cc7dc71158c885ef4a35",
+      "kernel_version": "6.18.62",
+      "kernel_release": "6.18.62-1-vyos"
+    },
+    "2026.11.17-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 44069062010,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 44069068374,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 44069075825,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 44069082860,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        }
+      },
+      "vyos_commit": "56ecf2f87c7b09fa8b82c4d0c46b5122e1b14c7d",
+      "kernel_version": "6.18.63",
+      "kernel_release": "6.18.63-1-vyos"
+    },
+    "2026.11.18-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 44289024638,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 44289033189,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 44289040364,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 2,
+          "retry_requested_for_attempt": 1
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 44289047478,
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "d18f2fb8e85024ecff8b156c8325cebdfb4a5cad",
+      "kernel_version": "6.18.64",
+      "kernel_release": "6.18.64-1-vyos"
+    },
+    "2026.11.20-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 44704831674,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 44704836703,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 44704841709,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 44704847310,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "90740b4e0b396fdaddf9290f1bf16f26a0c885db",
+      "kernel_version": "6.18.64",
+      "kernel_release": "6.18.64-1-vyos"
+    },
+    "2026.11.21-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 44866456128,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 44866459191,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 44866462390,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 44866465574,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "8decb75a7e56018cbf19dae336a24f2a6a86d206",
+      "kernel_version": "6.18.64",
+      "kernel_release": "6.18.64-1-vyos"
+    },
+    "2026.11.22-0018-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 44998979381,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 44998982363,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 44998985225,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 44998988325,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "91ccacad5e507a3aa70defe671bb633ceca54c4a",
+      "kernel_version": "6.18.64",
+      "kernel_release": "6.18.64-1-vyos"
+    },
+    "2026.11.25-0017-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 45535883405,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 45535889470,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 45535896077,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 45535901179,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "9d5cb26c68df2ab7b8e1a9b7ede3bf3d0113c7ad",
+      "kernel_version": "6.18.65",
+      "kernel_release": "6.18.65-1-vyos"
+    },
+    "2026.11.26-0016-rolling": {
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true,
+          "run_id": 45752160471,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "rock-5b": {
+          "dispatched": true,
+          "run_id": 45752164397,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "raspberry-pi-5": {
+          "dispatched": true,
+          "run_id": 45752168878,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        },
+        "orangepi5-plus": {
+          "dispatched": true,
+          "run_id": 45752173200,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 3,
+          "retry_requested_for_attempt": 2
+        }
+      },
+      "vyos_commit": "9d5cb26c68df2ab7b8e1a9b7ede3bf3d0113c7ad",
+      "kernel_version": "6.18.65",
+      "kernel_release": "6.18.65-1-vyos"
     }
   }
 }
