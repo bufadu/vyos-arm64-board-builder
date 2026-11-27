@@ -37,6 +37,17 @@ NEW_SUMMARY = (
     "for c in cpu_data]"
 )
 
+# vyos-1x T9638 (2026-11) reads CPU types from `lscpu --json`, which already
+# reports ARM vendor and model names. Such sources need no board-side patch.
+UPSTREAM_ARM_MARKERS = (
+    "cmdl(['lscpu', '--json'])",
+    "models = [c.get('model', 'unknown') for c in _get_raw_data()]",
+)
+
+
+def has_upstream_arm_support(source: str) -> bool:
+    return all(marker in source for marker in UPSTREAM_ARM_MARKERS)
+
 
 def patch_cpu_opmode(rootfs: Path) -> bool:
     target = rootfs / "usr/libexec/vyos/op_mode/cpu.py"
@@ -44,6 +55,9 @@ def patch_cpu_opmode(rootfs: Path) -> bool:
         raise SystemExit(f"VyOS CPU op-mode file is missing: {target}")
 
     source = target.read_text()
+    if has_upstream_arm_support(source):
+        py_compile.compile(str(target), doraise=True)
+        return False
     template_patched = NEW_TEMPLATE in source
     summary_patched = NEW_SUMMARY in source
     if template_patched and summary_patched:
@@ -68,6 +82,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("rootfs", type=Path)
     args = parser.parse_args()
+    target = args.rootfs / "usr/libexec/vyos/op_mode/cpu.py"
+    if target.is_file() and has_upstream_arm_support(target.read_text()):
+        patch_cpu_opmode(args.rootfs)
+        print("VyOS CPU display already supports ARM upstream (lscpu); no patch needed")
+        return
     changed = patch_cpu_opmode(args.rootfs)
     print("Patched VyOS CPU display for ARM" if changed else "VyOS ARM CPU display already patched")
 
